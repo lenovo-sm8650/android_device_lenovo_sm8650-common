@@ -1,6 +1,6 @@
 ## All proprietary files from this list are from the stock
 ## TB520FU_ROW_OPEN_USER_Q29300.0_A17_ZUI_18.5.10.037_ST_260929 firmware
-## of the Lenovo Yoga Tab Plus (lapis), common to the SM8650 platform.
+## of the Lenovo Yoga Tab Plus (TB520FU), common to the SM8650 platform.
 
 # ACDBs
 vendor/etc/acdbdata/ffv_models/ffv__5.0.1_0.1__3.0.0_0.0__eai_2.10_enpu3.pmd
